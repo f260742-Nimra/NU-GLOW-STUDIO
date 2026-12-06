@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customize | NU Glow Studio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>NU Glow Studio</h1>
+        <p>Light Up Your Moments</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collections</a>
+            <a href="shop.html">Shop</a>
+            <a href="customize.html">Customize</a>
+            <a href="about.html">About</a>
+        </nav>
+    </header>
+
+    <section class="heading">
+        <h2>Customize Your Own Candle</h2>
+        <p>Create a beautiful candle according to your choice.</p>
+    </section>
+
+    <section class="customize-section">
+
+        <div class="customize-image">
+            <img src="images/img1.jpg" alt="Custom Candle">
+            <h3>Your Personal Candle</h3>
+            <p>Make every moment special with your own design.</p>
+        </div>
+
+        <div class="customize-form">
+
+            <h2>Design Your Candle</h2>
+
+            <form action="create.html" method="get" target="_self">
+
+                <label>Enter Your Name</label>
+                <input type="text" name="customerName" required>
+
+                <label>Choose Fragrance</label>
+                <select name="fragrance" required>
+                    <option value="">Select Fragrance</option>
+                    <option>Lavender</option>
+                    <option>Vanilla</option>
+                    <option>Rose</option>
+                    <option>Jasmine</option>
+                    <option>Strawberry</option>
+                    <option>Chocolate</option>
+                </select>
+
+                <label>Choose Color</label>
+                <select name="color" required>
+                    <option value="">Select Color</option>
+                    <option>Light Purple</option>
+                    <option>Dark Purple</option>
+                    <option>Pink</option>
+                    <option>White</option>
+                    <option>Golden</option>
+                </select>
+
+                <label>Choose Size</label>
+                <select name="size" required>
+                    <option value="">Select Size</option>
+                    <option>Small</option>
+                    <option>Medium</option>
+                    <option>Large</option>
+                </select>
+
+                <label>Write Your Message</label>
+                <textarea name="message" required></textarea>
+
+                <label>Gift Wrapping</label>
+                <select name="giftWrapping" required>
+                    <option value="">Select Option</option>
+                    <option>Yes</option>
+                    <option>No</option>
+                </select>
+
+                <button type="submit" style="background-color:#e7bd72; color:#210923; padding:12px 25px; border:none; border-radius:8px; font-weight:bold; cursor:pointer;">
+                    Create My Candle
+                </button>
+
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>NU Glow Studio</h3>
+        <p>Light Up Your Moments</p>
+        <p>© 2026 NU Glow Studio</p>
+    </footer>
+
+</body>
+</html>
